@@ -91,7 +91,7 @@ NiFi's UI and API must be protected by the target deployment's authentication, a
 - **Message integration:** [Mosquitto cookbook](https://github.com/ZQM-Computing/mosquitto-cookbook) documents MQTT; integration remains a separate pattern.
 - **Documentation relationship:** [geospatial-cookbooks](https://github.com/ZQM-Computing/geospatial-cookbooks) indexes the series.
 
-## More from this series
+### More from this series
 
 - [prefect-cookbook](https://github.com/ZQM-Computing/prefect-cookbook) — Workflow orchestration, schedules, and deployments
 - [dlt-cookbook](https://github.com/ZQM-Computing/dlt-cookbook) — ELT pipelines from Python into Postgres and DuckDB
