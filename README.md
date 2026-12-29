@@ -41,7 +41,7 @@ Data engineers who build ingestion flows visually and need them running as servi
 
 All four patterns are explicitly design-only. Pattern 01 describes a UI-built GenerateFlowFile → LogAttribute flow, but its processor property spellings and UI behavior still require validation against NiFi 2.12.0. The repository has no GitHub Actions workflow; its local layout test checks that documented paths/files exist and does not run NiFi. Review [pattern 01](examples/01-first-flow/README.md) as a build sheet only. Do not treat the steps or expected queue/provenance behavior as an observed run. No executable quickstart is certified.
 
-## Patterns
+## Examples / Patterns
 
 | # | Example | Status | What it demonstrates |
 |---|---------|--------|----------------------|
@@ -63,16 +63,6 @@ nifi-cookbook/
 
 - First pattern pass: the first two table rows
 - Second pass: the remaining rows, from fleet-verified setups
-
-## Contributing
-
-A contributing guide lands with the first pattern pass. Report security issues to <zqmcomputing@gmail.com> — please do not open a public issue for those.
-
-## More from this series
-
-- [prefect-cookbook](https://github.com/ZQM-Computing/prefect-cookbook) — Workflow orchestration, schedules, and deployments
-- [dlt-cookbook](https://github.com/ZQM-Computing/dlt-cookbook) — ELT pipelines from Python into Postgres and DuckDB
-- [postgis-cookbook](https://github.com/ZQM-Computing/postgis-cookbook) — Spatial indexing, joins & KNN, SRID management, vector tiles
 
 ## Validation
 
@@ -101,9 +91,19 @@ NiFi's UI and API must be protected by the target deployment's authentication, a
 - **Message integration:** [Mosquitto cookbook](https://github.com/ZQM-Computing/mosquitto-cookbook) documents MQTT; integration remains a separate pattern.
 - **Documentation relationship:** [geospatial-cookbooks](https://github.com/ZQM-Computing/geospatial-cookbooks) indexes the series.
 
+## More from this series
+
+- [prefect-cookbook](https://github.com/ZQM-Computing/prefect-cookbook) — Workflow orchestration, schedules, and deployments
+- [dlt-cookbook](https://github.com/ZQM-Computing/dlt-cookbook) — ELT pipelines from Python into Postgres and DuckDB
+- [postgis-cookbook](https://github.com/ZQM-Computing/postgis-cookbook) — Spatial indexing, joins & KNN, SRID management, vector tiles
+
 ## Maintenance
 
 Maintained independently by ZQM Computing. The documented target is NiFi 2.12.0 with Java 21; fleet service deployment notes are historical and should be rechecked on the target host. There is no Actions workflow. Keep processor property names, deployment behavior, and PostGIS integration marked design-only until verified on the exact runtime.
+
+## Contributing
+
+A contributing guide lands with the first pattern pass. Report security issues to <zqmcomputing@gmail.com> — please do not open a public issue for those.
 
 ## License
 
