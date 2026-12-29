@@ -21,7 +21,7 @@ A **NiFi cookbook** for visual dataflow, ingestion, and feed-to-PostGIS pipeline
 
 **What it contributes:** Part of the ZQM Computing geospatial portfolio. The umbrella index for the series is [geospatial-cookbooks](https://github.com/ZQM-Computing/geospatial-cookbooks).
 
-**Standing:** This repository is maintained independently. Automated checks cover only the paths and environments configured in its workflows; they do not establish production readiness or operational certification.
+**Standing:** This repository is maintained independently and has no GitHub Actions workflow. Its local layout test checks that documented example paths and repository files exist; it does not validate NiFi flow execution, processor configuration, service deployment, or PostGIS integration.
 
 ## Who this is for
 
