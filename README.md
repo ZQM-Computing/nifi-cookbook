@@ -29,6 +29,10 @@ A **NiFi cookbook** for visual dataflow, ingestion, and feed-to-PostGIS pipeline
 
 Data engineers who build ingestion flows visually and need them running as services.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
+
 ## Prerequisites
 
 - NiFi 2.12.0
